@@ -2,7 +2,7 @@
 
 From the indicator menu you can activate your created worksets by clicking them. When a workset is activated, you can close it gracefully by clicking it again (you *should* be prompted to save your work) 
 
-| [![Tray Menu](images/tray_menu.png)] | [![Tray Menu activated](images/tray_menu_activated.png)] |
+| ![Tray Menu](images/tray_menu.png) | ![Tray Menu activated](images/tray_menu_activated.png) |
 |:---:|:---:|
 | Tray menu | Tray menu with one workset activated |
 
