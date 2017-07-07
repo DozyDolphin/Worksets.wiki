@@ -3,12 +3,16 @@
 From the indicator menu you can activate your created worksets by clicking them. When a workset is activated, you can close it gracefully by clicking it again (you *should* be prompted to save your work) 
 
 | ![Tray Menu](images/tray_menu.png) | | ![Tray Menu activated](images/tray_menu_activated.png) |
-|:---:|:----------------:|:---:|
+|:---:|:---:|:---:|
 | Tray menu | | Tray menu with activated workset |
 
-You can also access the manage worksets and settings menu and finally choose to close the application
+You can also access the manage worksets and settings menu, and finally you can choose to close the application.
 
 ## Managing worksets
+
+| ![Manage Worksets](images/manage_worksets.png) |
+|:---:|
+| Dialog for managing worksets |
 
 You can rearrange the order worksets appear in the indicator menu by drag and drop
 
@@ -18,7 +22,11 @@ You can edit an workset by double clicking on it
 
 You can create a new workset
 
-### Creating a workset
+### Creating (or editing) a workset
+
+| ![Workset dialog](images/workset_dialog.png) |
+|:---:|
+| Dialog for creating/editing worksets |
 
 #### Name
 Each workset must have a unique name. A maximum length of XX characters for the name is recommended. 
@@ -46,7 +54,11 @@ You can rearrange the launch order of apps in the workset by drag and drop. *The
 
 You can delete apps by marking them and using the delete button.
 
-#### Configuring an app
+#### Configuring an application
+
+| ![App dialog](images/app_dialog.png) |
+|:---:|
+| Dialog for creating/editing applications |
 
 ##### Name
 Give the app a name. Choose an appropriate name for what the app is used for - e.g. if you're launching Youtube in your browser call it Youtube and not Firefox/Chrome.
@@ -84,6 +96,10 @@ Check if the application shows a splash screen on startup. This will wait for th
 If the application detects if there are open windows on launch and uses them, use this option.
 
 ## Settings
+
+| ![Settings dialog](images/settings_dialog.png) |
+|:---:|
+| The settings dialog |
 
 * Rescan available monitors and desktops
 
