@@ -5,11 +5,7 @@ Worksets can then also easily be uninstalled.
 
 **0. Install dependencies**
 
-`(sudo) apt install wmctrl xdotool python3-pyqt5`
-
-if you want to install via pip:
-
-`sudo apt install python3-pip`
+`(sudo) apt install wmctrl xdotool python3-pyqt5 python3-pip`
 
 **1. Download source distribution here**
 
