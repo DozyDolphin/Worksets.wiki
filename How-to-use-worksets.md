@@ -1,3 +1,5 @@
+Worksets is an application for configuring groups of applications to be launched and placed at specified locations on your desktop. When you launch Worksets it puts an entry in the systemtray, from where you will access the application.  
+
 ## The Menu
 
 From the indicator menu you can activate your created worksets by clicking them. When a workset is activated, you can close it gracefully by clicking it again (you *should* be prompted to save your work) 
