@@ -78,6 +78,7 @@ As of now Worksets has 13 predefined possible options for placing the window:
 * 1/3 right
 * 2/3 right
 
+
 ## Settings
 From the settings dialog you can rescan your desktop configuration, change the language, choose a default script library and handle various logging options.
 
@@ -85,10 +86,8 @@ From the settings dialog you can rescan your desktop configuration, change the l
 |:---:|
 | The settings dialog |
 
-* Rescan available monitors and desktops
+* Rescan available monitors and desktops  
   *As of now, no confirmation is shown to the user that the scan has happened and configuration possibly updated.*
-* Change the language of Worksets. .
-
 * Default directory for scripts is your home folder.
 
 ### Language
@@ -98,4 +97,4 @@ Default is set to System locale - if your language isn't supported it defaults t
 ### Logging
 * Enable or disable logging for Worksets - by default *enabled*. 
 * Change the loglevel. Default level is *Warning*.
-* Change the location for log files. Default location is ~/.config/worksets/logs.
+* Change the location for log files. Default location is *~/.config/worksets/logs*.
