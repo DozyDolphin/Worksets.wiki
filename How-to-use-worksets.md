@@ -1,9 +1,9 @@
 ## The Menu
 
-From the indicator menu you can activate you worksets by clicking them. When a workset is activated (See figure X), you can close it gracefully by clicking it again (you *should* be prompted to save your work) 
-
-|[[images/tray_menu.png]]  |         |[[images/tray_menu_activated.png]]|
-| Worksets tray menu       |         | Worksets tray menu with workset activated |
+From the indicator menu you can activate your created worksets by clicking them. When a workset is activated, you can close it gracefully by clicking it again (you *should* be prompted to save your work) 
+| [[images/tray_menu.png]] | [[images/tray_menu_activated.png]] |
+|:---:|:---:|
+| Tray menu | Tray menu with one workset activated |
 
 You can also access the manage worksets and settings menu and finally choose to close the application
 
