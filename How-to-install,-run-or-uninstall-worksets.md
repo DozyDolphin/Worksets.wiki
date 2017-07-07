@@ -1,5 +1,4 @@
-It is recommended to install via pip, since Worksets depends on TinyDb (which can be fetched automatically).
-Worksets can then also easily be uninstalled.
+It is recommended to install via pip, since Worksets can then easily be uninstalled again.
 
 # Install
 
