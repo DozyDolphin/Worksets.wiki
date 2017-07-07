@@ -52,7 +52,7 @@ Here you specify which application to run (and parameters for the application if
 |:---:|
 | Dialog for creating/editing applications |
 
-*By default "Creates a new window" is enabled, and "Has splash screen" and "Uses existing window if one is present" are disabled.
+*By default "Creates a new window" is enabled, and "Has splash screen" and "Uses existing window if one is present" are disabled.*
 
 #### Has a splash screen
 Enable this if the application launches with a splash screen. Otherwise Worksets will not be able to find the correct window to place. 
