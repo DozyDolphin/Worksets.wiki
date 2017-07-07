@@ -12,7 +12,7 @@ It is recommended to install via pip, since Worksets can then easily be uninstal
 
 **2. Navigate to the .tar.gz file and run:**
 
-`sudo pip3 install worksets-X.X.tar.gz`
+`pip3 install --user worksets-X.X.tar.gz`
 
 ### Manual installation
 
