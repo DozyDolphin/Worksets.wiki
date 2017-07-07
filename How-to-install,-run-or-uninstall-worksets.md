@@ -1,4 +1,5 @@
-It is recommended to install via pip, since Worksets can then easily be uninstalled.
+It is recommended to install via pip, since Worksets depends on TinyDb (which can be fetched automatically).
+Worksets can then also easily be uninstalled.
 
 # Install
 
@@ -12,13 +13,13 @@ if you want to install via pip:
 
 **1. Download source distribution here**
 
-## Installation via pip
+### Installation via pip
 
 **2. Navigate to the .tar.gz file and run:**
 
-`pip3 install worksets-X.X.tar.gz`
+`sudo pip3 install worksets-X.X.tar.gz`
 
-## Manual installation
+### Manual installation
 
 **2. Navigate to the .tar.gz file and unpack it:**
 
@@ -36,8 +37,33 @@ if you want to install via pip:
 
 `worksets`
 
-# Uninstall
+## Uninstall with pip
 
-## With pip
+**1.** Run:
 
-## Without pip
+`pip3 uninstall worksets`
+
+**2.** If you have run the program, remove the folder:
+
+`~/.config/worksets`
+
+## Manual uninstall
+
+**1.** remove the folder worksets from
+
+`/usr/local/lib/pythonVERSION/dist-packages/`
+
+**2.** remove the bin from
+
+`?`
+
+**3.** If you have run the program, remove the folder:
+
+`~/.config/worksets`
+
+## Remove dependencies
+
+`sudo apt remove wmctrl xdotool python3-pyqt5`
+
+
+`sudo pip3 uninstall tinydb`
