@@ -37,6 +37,8 @@ if you want to install via pip:
 
 `worksets`
 
+#Uninstall
+
 ## Uninstall with pip
 
 **1.** Run:
