@@ -10,15 +10,16 @@ You can also access the manage worksets and settings menu, and finally you can c
 
 ## Managing worksets
 
+In the managing worksets dialog you can create, edit and delete your worksets.
+You can also rearrange the order worksets appear in the indicator menu by dragging and dropping them
+
 | ![Manage Worksets](images/manage_worksets.png) |
 |:---:|
 | Dialog for managing worksets |
 
-You can rearrange the order worksets appear in the indicator menu by drag and drop
+* Delete worksets by marking them and using the delete button
 
-You can delete worksets by marking them and using the delete button.
-
-You can edit an workset by double clicking on it
+* Edit a workset by double clicking on it
 
 You can create a new workset
 
