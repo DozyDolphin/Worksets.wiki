@@ -21,16 +21,17 @@ You can also rearrange the order worksets appear in the indicator menu by draggi
 
 * Edit a workset by double clicking on it
 
-You can create a new workset
-
 ### Creating (or editing) a workset
+
+A workset consists of a number of applications and optionally a "init-script" that runs first when the workset is executed. You can rearrange the launch order of apps in the workset by drag and drop. *The app that should have initial focus should be last on the list*.
 
 | ![Workset dialog](images/workset_dialog.png) |
 |:---:|
 | Dialog for creating/editing worksets |
 
-#### Name
-Each workset must have a unique name. A maximum length of XX characters for the name is recommended. 
+* Each workset must have a unique name.
+* Delete applications by marking them and using the delete button.
+* Test your Workset when configured by pressing the test button.
 
 #### Supplying an Init script
 You can supply a bash script to be run initially when launching the workset.
@@ -38,22 +39,9 @@ You can supply a bash script to be run initially when launching the workset.
 To make sure it works please adhere to the following guidelines:
 
 * Understand the code you specify for execution - it *will* be executed with **no regards for the safety of your system**.
-* Please put the following shebang at the top of the file, which should guarantee execution on most linux systems:
-
-```
-#!bash
-
-#!/usr/bin/env bash
-```
 * Make sure the file is executable
 * Use absolute filepaths in your script
 * Test your script *before* marking it for execution through Worksets
-
-#### Managing apps
-
-You can rearrange the launch order of apps in the workset by drag and drop. *The app that should have initial focus should be last on the list*.
-
-You can delete apps by marking them and using the delete button.
 
 #### Configuring an application
 
