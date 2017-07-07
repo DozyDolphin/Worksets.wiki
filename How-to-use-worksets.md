@@ -43,7 +43,7 @@ To make sure it works please adhere to the following guidelines:
 * Use absolute filepaths in your script
 * Test your script *before* marking it for execution through Worksets
 
-## Configuring an application
+## Adding an application
 
 | ![App dialog](images/app_dialog.png) |
 |:---:|
