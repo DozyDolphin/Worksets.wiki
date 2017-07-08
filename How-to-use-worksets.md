@@ -93,7 +93,7 @@ From the settings dialog you can rescan your desktop configuration, change the l
 * Default directory for scripts is your home folder.
 
 ### Language
-Default is set to System locale - if your language isn't supported it defaults to english.
+Default is set to System locale - if your language isn't supported it defaults to english.  
 *At the moment the only available languages are: English, danish.*
 
 ### Logging
