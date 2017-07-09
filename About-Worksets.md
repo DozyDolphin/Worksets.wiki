@@ -3,14 +3,14 @@ Worksets helps you to quickly launch and arrange multiple applications in your d
 It runs on python 3/PyQt 5, relies on TinyDB, wmctrl and XDOTool. 
 Built for Unity 7 (R.I.P) and has been tested on Ubuntu 16.04.
 
-##Features
+### Features
 
 * Create worksets for running and placing apps in predefined positions on the monitor and desktop of your choice
 * Define scripts to be run at start of workset launch
 * Easy access to use, create and manage your worksets through the systemtray
 * Open *and* close worksets from the systemtray (you *should* be prompted to save your work)
 
-## Requirements
+### Requirements
 * Unity 7 with X11 window manager (Tested on Ubuntu 16.04)
 * Python 3
 * PyQt5
