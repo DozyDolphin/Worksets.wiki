@@ -2,17 +2,17 @@ It is recommended to install via pip, since Worksets can then easily be uninstal
 
 ## Install
 
-**0. Install dependencies**
+**0.** Install dependencies
 
 `(sudo) apt install wmctrl xdotool python3-pyqt5 python3-pip`
 
-**1. Download source distribution here**
+**1.** Download source distribution here
 
-**2. Navigate to the .tar.gz file and run:**
+**2.** Navigate to the .tar.gz file and run:
 
 `pip3 install --user worksets-X.X.tar.gz`
 
-# Run
+## Run
 
 **1.** Ctrl+Alt+T to open a terminal window.
 
@@ -20,9 +20,7 @@ It is recommended to install via pip, since Worksets can then easily be uninstal
 
 `worksets`
 
-#Uninstall
-
-## Uninstall with pip
+## Uninstall
 
 **1.** Ctrl+Alt+T to open a terminal window.
 
