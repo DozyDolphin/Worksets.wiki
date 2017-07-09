@@ -1,6 +1,6 @@
 It is recommended to install via pip, since Worksets can then easily be uninstalled again.
 
-# Install
+## Install
 
 **0. Install dependencies**
 
@@ -8,21 +8,9 @@ It is recommended to install via pip, since Worksets can then easily be uninstal
 
 **1. Download source distribution here**
 
-### Installation via pip
-
 **2. Navigate to the .tar.gz file and run:**
 
 `pip3 install --user worksets-X.X.tar.gz`
-
-### Manual installation
-
-**2. Navigate to the .tar.gz file and unpack it:**
-
-`tar -xvzf worksets-X.X.tar.gz`
-
-**3. navigate into the unpacked project folder and run:**
-
-`python3 setup.py install`
 
 # Run
 
@@ -36,31 +24,18 @@ It is recommended to install via pip, since Worksets can then easily be uninstal
 
 ## Uninstall with pip
 
-**1.** Run:
+**1.** Ctrl+Alt+T to open a terminal window.
+
+**2.** Run:
 
 `pip3 uninstall worksets`
 
-**2.** If you have run the program, remove the folder:
+**(3.)** If you have run the program, remove the folder:
 
 `~/.config/worksets`
 
-## Manual uninstall
-
-**1.** remove the folder worksets from
-
-`/usr/local/lib/pythonVERSION/dist-packages/`
-
-**2.** remove the bin from
-
-`?`
-
-**3.** If you have run the program, remove the folder:
-
-`~/.config/worksets`
-
-## Remove dependencies
+### Remove dependencies
 
 `sudo apt remove wmctrl xdotool python3-pyqt5`
-
 
 `sudo pip3 uninstall tinydb`
