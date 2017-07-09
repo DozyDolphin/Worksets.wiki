@@ -6,7 +6,7 @@ It is recommended to install via pip, since Worksets can then easily be uninstal
 
 `(sudo) apt install wmctrl xdotool python3-pyqt5 python3-pip`
 
-**1.** Download source distribution here
+**1.** Download source distribution [here](https://github.com/DozyDolphin/Worksets/releases)
 
 **2.** Navigate to the .tar.gz file and run:
 
