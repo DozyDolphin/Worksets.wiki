@@ -1,5 +1,4 @@
-It is recommended to install via pip, since Worksets can then easily be uninstalled again.
-
+It is recommended to install via pip.
 ## Install
 
 **0.** Install dependencies
